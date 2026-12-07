@@ -19,7 +19,7 @@ repositories {
 
 dependencies {
     // Kotlin libraries (stdlib is added by the Kotlin JVM plugin).
-    implementation(platform("org.jetbrains.kotlin:kotlin-bom:2.4.21"))
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:2.5.0"))
 
     implementation(platform("com.oracle.oci.sdk:oci-java-sdk-bom:3.103.0"))
     implementation("com.oracle.oci.sdk:oci-java-sdk-common-httpclient-jersey3")
