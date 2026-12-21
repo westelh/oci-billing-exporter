@@ -61,7 +61,7 @@ dependencies {
     implementation("com.github.victools:jsonschema-generator")
     implementation("com.github.victools:jsonschema-module-jackson")
 
-    testImplementation(platform("io.kotest:kotest-bom:6.2.7"))
+    testImplementation(platform("io.kotest:kotest-bom:6.3.0"))
     testImplementation("io.kotest:kotest-runner-junit5")
     testImplementation("io.kotest:kotest-assertions-core")
 }
