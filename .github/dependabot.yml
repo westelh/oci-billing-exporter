@@ -9,6 +9,12 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      # Update the Kotlin JVM plugin and Kotlin BOM together in a single PR.
+      kotlin:
+        patterns:
+          - "jvm"
+          - "org.jetbrains.kotlin*"
     ignore:
       # Victools 5 requires Jackson 3; retain Jackson 2 while the OCI SDK uses it.
       # Continue receiving Victools 4.x minor and patch updates.
